@@ -56,7 +56,7 @@ if __name__ == '__main__':
     main()
 ```
 
-> `CsvEnsembleReader` is initialized using a path to a directory **NOT** to an individual file
+> `CsvEnsembleReader` is initialized using a path to a directory **NOT** an explicit path to an individual file
 
 > `reader.Read("american", ensembleStartDate, ensembleEndDate)` will build the file path to an individual forecast ensemble. The watershed name needs to match the input csv file
 
