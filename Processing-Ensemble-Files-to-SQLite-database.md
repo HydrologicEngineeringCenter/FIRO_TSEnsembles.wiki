@@ -51,6 +51,10 @@ def main():
     # Write the time series to the database
     dbFile.write(ets)
 
+    # Close the database
+    dbFile.close()
+
+
 
 if __name__ == '__main__':
     main()
