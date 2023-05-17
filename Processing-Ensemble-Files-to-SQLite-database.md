@@ -66,5 +66,5 @@ if __name__ == '__main__':
     - Environment variables: `PYTHONUNBUFFERED=1;TMP=C:\Temp;TEMP=C:\Temp`
     - Interpreter options
         -  `-Djava.library.path="C:\Local_Software\HEC-DSSVue 3.2.3\lib"`
-        - `-Dpython.path="C:\workspace\git_clones\folsom-cs-at-modeling\jars\FIRO_TSEnsembles-1.0.1.jar";"C:\workspace\git_clones\folsom-cs-at-modeling\jars\sqlite-jdbc-3.30.1.jar";C:\workspace\git_clones\folsom-cs-at-modeling\jars\ensemble-dss-0.1.jar`
+        - `-Dpython.path="C:\workspace\git_clones\folsom-cs-at-modeling\jars\FIRO_TSEnsembles-1.0.1.jar";"C:\workspace\git_clones\folsom-cs-at-modeling\jars\sqlite-jdbc-3.30.1.jar"`
 
