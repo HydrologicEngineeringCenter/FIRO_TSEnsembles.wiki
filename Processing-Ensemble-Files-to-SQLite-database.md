@@ -1,6 +1,7 @@
 # Problem
 
 I have a folder full on ensemble forecasts and I need to process them into SQLite database.
+![image](https://github.com/HydrologicEngineeringCenter/FIRO_TSEnsembles/assets/11522898/b48a5b44-a8ed-4ac1-9deb-1dad36450ca7)
 
 # Objective 
 
@@ -15,9 +16,9 @@ Create a single sqlite database file containing a time-series of ensemble foreca
 |-:|-: |   
 |![image](https://github.com/HydrologicEngineeringCenter/FIRO_TSEnsembles/assets/11522898/da8637b6-0f07-4be8-9eaa-d933e6502cd4)|![image](https://github.com/HydrologicEngineeringCenter/FIRO_TSEnsembles/assets/11522898/5274b9c4-547c-41f8-9ef2-b5a57815eb98)|
 
-3. Configure project native library location (I use HEC-DSSVue)
+3. Redirect `tmp` and `temp` from IntelliJ Terminals
 
-![image](https://github.com/HydrologicEngineeringCenter/FIRO_TSEnsembles/assets/11522898/3e97d656-9c92-4dda-abf6-e3629857cd08)
+![image](https://github.com/HydrologicEngineeringCenter/FIRO_TSEnsembles/assets/11522898/876cae5d-0609-41c9-ac34-deb61740e7a5)
 
 4. Make Jython Script
 
